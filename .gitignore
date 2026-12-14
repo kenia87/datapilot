@@ -1,0 +1,3 @@
+%%writefile .env
+OPENROUTER_API_KEY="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"
+OPENROUTER_MODEL="google/gemini-2.5-flash:free"
