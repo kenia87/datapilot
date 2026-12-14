@@ -5,10 +5,10 @@ O **Datapilot** é um painel de vendas que utiliza Python com opção de chat, o
 As etapas de desenvolvimento são as seguintes:
 - Os dados passam pela pipeline ETL,  métricas são construídas,  o painel é feito pelo **Streamlit** e os gráficos pelo **Plotly**;
 - O arquivo app.py é rodado pelo **localtunnel**; 
-- O agente de IA vem de um modelo copiado do **OpenRouter**, um arquivo env é salvo com  o modelo de inteligencia artificial; 
+- O agente de IA vem de um modelo copiado do **OpenRouter**, um arquivo .env é salvo com  o modelo de inteligencia artificial; 
 - Ferramentas implementadas para consulta do agente: resumo das vendas, faturamento mensal e taxa percentual de cancelamento de pedidos.
 
-Ao final, foram adicionado um arquivo README.md e prints da tela do app ao portifólio do projeto.
+Ao final, foram adicionados um arquivo README.md e prints da tela do app ao portifólio do projeto.
 
 Estrutura do Projeto:
 
@@ -27,6 +27,8 @@ datapilot/
 ├── .toml
 ├── README.md
 └── uv.lock
+
+Prints de tela do app:
 
 <img width="1280" height="1024" alt="Captura de Tela (1039)" src="https://github.com/user-attachments/assets/727ac7b1-74f1-4c3d-8e54-0a5b0f1c7eae" />
 
