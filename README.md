@@ -1,5 +1,7 @@
 # Datapilot
 
+Projeto desenvolvido no Bootcamp DIO - Dados com Python e IA
+
 O **Datapilot** é um painel de vendas que utiliza Python com opção de chat, onde um agente de IA responde suas perguntas por meio de métricas. Os dados concedidos ao app foram obtidos através de uma planilha de vendas no formato CSV.
 
 As etapas de desenvolvimento são as seguintes:
