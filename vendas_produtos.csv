@@ -1,0 +1,51 @@
+pedido_id,data_venda,produto,categoria,quantidade,preco_unitario,valor_total,forma_pagamento,canal_venda,estado
+1004,2026-01-04,"Monitor Ultrawide 29""",Monitores,4,1320.5,5282.0,PIX,Marketplace,SC
+1041,2026-01-05,SSD NVMe 1TB,Armazenamento,3,490.0,1470.0,Cartão de Débito,Site,RJ
+1036,2026-01-30,"Monitor Ultrawide 29""",Monitores,3,1390.0,4170.0,Cartão de Crédito,Loja Física,SP
+1037,2026-01-30,Notebook Pro 15,Eletrônicos,4,4500.0,18000.0,Cartão de Crédito,App,RJ
+1034,2026-01-31,SSD NVMe 1TB,Armazenamento,2,441.0,882.0,PIX,Marketplace,SP
+1030,2026-02-01,Carregador Rápido 65W,Acessórios,1,135.0,135.0,Cartão de Débito,Loja Física,RJ
+1025,2026-02-02,Mouse Sem Fio Ergonômico,Periféricos,2,120.0,240.0,Boleto,Site,RS
+1026,2026-02-06,Hub USB-C 7 em 1,Acessórios,2,165.0,330.0,Cartão de Crédito,App,RJ
+1007,2026-02-10,Suporte Articulado para Monitor,Acessórios,1,162.0,162.0,Boleto,Loja Física,RS
+1048,2026-02-27,Suporte Articulado para Monitor,Acessórios,4,180.0,720.0,Cartão de Crédito,App,SP
+1049,2026-03-07,Cadeira de Escritório Ergonômica,Móveis,2,855.0,1710.0,Cartão de Crédito,Loja Física,SC
+1042,2026-03-09,Suporte Articulado para Monitor,Acessórios,2,171.0,342.0,Boleto,Site,RS
+1033,2026-05-02,Notebook Pro 15,Eletrônicos,1,4500.0,4500.0,PIX,Marketplace,PE
+1028,2026-05-05,"Monitor Ultrawide 29""",Monitores,2,1251.0,2502.0,Cartão de Débito,Marketplace,RS
+1014,2026-05-07,Teclado Mecânico RGB,Periféricos,3,350.0,1050.0,Boleto,Marketplace,BA
+1032,2026-05-08,Teclado Mecânico RGB,Periféricos,3,315.0,945.0,Cartão de Crédito,Marketplace,RJ
+1050,2026-05-08,Notebook Pro 15,Eletrônicos,3,4500.0,13500.0,Cartão de Crédito,Loja Física,BA
+1023,2026-05-16,Smartphone 128GB,Celulares,4,1899.9,7599.6,Cartão de Débito,App,RS
+1040,2026-05-16,Smartphone 128GB,Celulares,3,1899.9,5699.7,Cartão de Débito,App,PR
+1044,2026-05-16,Smartphone 128GB,Celulares,1,1899.9,1899.9,Cartão de Crédito,Site,MG
+1010,2026-05-17,Cadeira de Escritório Ergonômica,Móveis,3,950.0,2850.0,Cartão de Crédito,App,RS
+1011,2026-05-19,Teclado Mecânico RGB,Periféricos,4,315.0,1260.0,PIX,Loja Física,SP
+1001,2026-05-21,Smartphone 128GB,Celulares,1,1899.9,1899.9,PIX,App,MG
+1009,2026-05-23,"Monitor Ultrawide 29""",Monitores,1,1251.0,1251.0,Cartão de Débito,Loja Física,MG
+1035,2026-05-27,Webcam Full HD 1080p,Periféricos,3,189.0,567.0,Cartão de Débito,Marketplace,MG
+1018,2026-05-31,Smartphone 128GB,Celulares,3,1899.9,5699.7,Cartão de Débito,App,PE
+1021,2026-06-07,Notebook Pro 15,Eletrônicos,1,4275.0,4275.0,PIX,Site,RS
+1005,2026-06-22,Headset Gamer 7.1,Áudio,2,280.0,560.0,Cartão de Crédito,Site,BA
+1045,2026-06-25,Headset Gamer 7.1,Áudio,3,280.0,840.0,PIX,Loja Física,PE
+1029,2026-07-01,Mouse Sem Fio Ergonômico,Periféricos,1,108.0,108.0,Cartão de Débito,Marketplace,PE
+1012,2026-07-25,"Monitor Ultrawide 29""",Monitores,1,1320.5,1320.5,Boleto,Site,RS
+1038,2026-07-26,Hub USB-C 7 em 1,Acessórios,1,165.0,165.0,Cartão de Crédito,App,SP
+1016,2026-08-05,Mouse Sem Fio Ergonômico,Periféricos,2,120.0,240.0,Cartão de Crédito,Marketplace,BA
+1043,2026-08-13,Cadeira de Escritório Ergonômica,Móveis,3,950.0,2850.0,Boleto,Site,PR
+1022,2026-09-06,Hub USB-C 7 em 1,Acessórios,1,165.0,165.0,Cartão de Crédito,App,MG
+1003,2026-09-16,Mouse Sem Fio Ergonômico,Periféricos,2,120.0,240.0,Cartão de Crédito,App,BA
+1019,2026-09-17,Notebook Pro 15,Eletrônicos,3,4500.0,13500.0,Cartão de Crédito,Loja Física,RS
+1015,2026-09-18,Cadeira de Escritório Ergonômica,Móveis,2,950.0,1900.0,Cartão de Débito,Site,SP
+1027,2026-09-21,Notebook Pro 15,Eletrônicos,3,4500.0,13500.0,PIX,Loja Física,PE
+1031,2026-10-02,"Monitor Ultrawide 29""",Monitores,2,1390.0,2780.0,Cartão de Débito,App,BA
+1020,2026-10-04,Teclado Mecânico RGB,Periféricos,3,350.0,1050.0,Cartão de Crédito,Loja Física,PE
+1017,2026-10-11,Hub USB-C 7 em 1,Acessórios,4,156.75,627.0,Cartão de Crédito,Site,PR
+1002,2026-10-30,Carregador Rápido 65W,Acessórios,1,135.0,135.0,Cartão de Débito,Site,SP
+1006,2026-11-06,Mouse Sem Fio Ergonômico,Periféricos,3,114.0,342.0,Boleto,Site,PE
+1046,2026-11-21,Headset Gamer 7.1,Áudio,1,280.0,280.0,Cartão de Débito,Loja Física,SP
+1047,2026-11-23,Notebook Pro 15,Eletrônicos,3,4500.0,13500.0,Boleto,App,PE
+1024,2026-11-29,Carregador Rápido 65W,Acessórios,3,121.5,364.5,Boleto,Marketplace,PE
+1013,2026-12-02,Hub USB-C 7 em 1,Acessórios,3,165.0,495.0,Cartão de Débito,Marketplace,PE
+1039,2026-12-03,Hub USB-C 7 em 1,Acessórios,1,148.5,148.5,Boleto,Loja Física,RS
+1008,2026-12-05,Carregador Rápido 65W,Acessórios,1,135.0,135.0,PIX,Loja Física,RJ
